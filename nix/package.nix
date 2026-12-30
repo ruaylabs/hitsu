@@ -19,12 +19,12 @@
 
 stdenv.mkDerivation rec {
   pname = "hitsu";
-  version = "0.13.3";
+  version = "0.13.4";
 
   # Upstream currently publishes Linux binaries only for x86_64.
   src = fetchurl {
     url = "https://github.com/ruaylabs/hitsu/releases/download/v${version}/Hitsu_${version}_amd64.deb";
-    sha256 = "f053a8fc06afcf2aa642be97af8d7109c5bb5fb3f0c9db6431718a8794645448";
+    sha256 = "130b161465c20800c69249e332f369b246b985618c749aebd809123f59ba1aee";
   };
 
   nativeBuildInputs = [
