@@ -1,6 +1,6 @@
 [package]
 name = "hitsu"
-version = "0.13.4"
+version = "0.13.5"
 description = "Hitsu — native desktop password manager"
 authors = ["you"]
 edition = "2021"
